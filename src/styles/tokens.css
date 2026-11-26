@@ -1,0 +1,147 @@
+/* ==========================================================================
+   OPSGRID design tokens
+   Dark is the default theme; light is an explicit, separately tuned theme.
+   ========================================================================== */
+
+:root,
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  /* Surfaces */
+  --canvas: #090d16;
+  --surface: #101725;
+  --surface-2: #131c2c;
+  --elevated: #192437;
+  --elevated-2: #1f2c42;
+  --overlay: rgba(4, 7, 13, 0.72);
+
+  /* Borders */
+  --border: #263449;
+  --border-subtle: #1b2638;
+  --border-strong: #34455f;
+
+  /* Ink */
+  --text: #e6ebf4;
+  --text-muted: #9aa8bc;
+  --text-subtle: #6b7a90;
+  --text-on-accent: #ffffff;
+
+  /* Accents */
+  --primary: #3b82f6;
+  --primary-hover: #2f6fe0;
+  --primary-text: #7fb0ff;
+  --primary-soft: rgba(59, 130, 246, 0.12);
+  --primary-ring: rgba(59, 130, 246, 0.5);
+
+  --success: #22c55e;
+  --success-text: #53c556;
+  --success-soft: rgba(34, 197, 94, 0.12);
+  --warning: #f59e0b;
+  --warning-text: #fbbf24;
+  --warning-soft: rgba(245, 158, 11, 0.12);
+  --danger: #ef4444;
+  --danger-text: #f87171;
+  --danger-soft: rgba(239, 68, 68, 0.12);
+  --info: #38bdf8;
+  --info-soft: rgba(56, 189, 248, 0.12);
+  --violet: #a78bfa;
+  --violet-soft: rgba(167, 139, 250, 0.12);
+  --neutral-soft: rgba(148, 163, 184, 0.12);
+
+  /* Chart chrome */
+  --chart-grid: #1e2a3d;
+  --chart-axis: #34455f;
+
+  /* Shape */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius: 8px;
+  --radius-lg: 12px;
+  --radius-pill: 999px;
+
+  /* Spacing (4px grid) */
+  --s1: 4px;
+  --s2: 8px;
+  --s3: 12px;
+  --s4: 16px;
+  --s5: 20px;
+  --s6: 24px;
+  --s8: 32px;
+  --s10: 40px;
+
+  /* Elevation */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-pop: 0 16px 40px rgba(0, 0, 0, 0.5), 0 0 0 1px var(--border);
+  --focus-ring: 0 0 0 2px var(--canvas), 0 0 0 4px var(--primary-ring);
+
+  /* Type */
+  --font: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;
+  --fs-xs: 11px;
+  --fs-sm: 12px;
+  --fs-base: 13px;
+  --fs-md: 14px;
+  --fs-lg: 16px;
+  --fs-xl: 20px;
+  --fs-2xl: 26px;
+
+  /* Layout */
+  --sidebar-w: 240px;
+  --sidebar-w-collapsed: 64px;
+  --topbar-h: 56px;
+  --row-h: 44px;
+
+  /* Motion */
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --dur-fast: 120ms;
+  --dur: 180ms;
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+  --canvas: #f4f6fa;
+  --surface: #ffffff;
+  --surface-2: #f8fafc;
+  --elevated: #eef2f7;
+  --elevated-2: #e4e9f1;
+  --overlay: rgba(15, 23, 42, 0.4);
+
+  --border: #dbe2ec;
+  --border-subtle: #e9edf3;
+  --border-strong: #c3cddb;
+
+  --text: #0f172a;
+  --text-muted: #4b5a70;
+  --text-subtle: #7a879a;
+
+  --primary: #2563eb;
+  --primary-hover: #1d4ed8;
+  --primary-text: #1d4ed8;
+  --primary-soft: rgba(37, 99, 235, 0.09);
+  --primary-ring: rgba(37, 99, 235, 0.4);
+
+  --success: #16a34a;
+  --success-text: #15803d;
+  --success-soft: rgba(22, 163, 74, 0.1);
+  --warning: #d97706;
+  --warning-text: #b45309;
+  --warning-soft: rgba(217, 119, 6, 0.1);
+  --danger: #dc2626;
+  --danger-text: #b91c1c;
+  --danger-soft: rgba(220, 38, 38, 0.08);
+  --info: #0284c7;
+  --info-soft: rgba(2, 132, 199, 0.09);
+  --violet: #7c3aed;
+  --violet-soft: rgba(124, 58, 237, 0.09);
+  --neutral-soft: rgba(71, 85, 105, 0.09);
+
+  --chart-grid: #e7ebf1;
+  --chart-axis: #c3cddb;
+
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.06);
+  --shadow-pop: 0 16px 40px rgba(15, 23, 42, 0.14), 0 0 0 1px var(--border);
+}
+
+:root[data-density='compact'] {
+  --row-h: 36px;
+}

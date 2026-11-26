@@ -1,0 +1,114 @@
+.chart-body {
+  min-height: 120px;
+}
+
+.chart-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  list-style: none;
+  margin: 0 0 12px;
+  padding: 0;
+  font-size: var(--fs-sm);
+  color: var(--text-muted);
+}
+
+.chart-legend li {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.chart-legend__swatch {
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  background: var(--swatch);
+  flex-shrink: 0;
+  display: inline-block;
+}
+
+.chart-legend__swatch--dashed {
+  height: 2px;
+  width: 14px;
+  border-radius: 0;
+  background: repeating-linear-gradient(90deg, var(--swatch) 0 4px, transparent 4px 7px);
+}
+
+.chart-tooltip {
+  min-width: 160px;
+  padding: 8px 10px;
+  border-radius: var(--radius-sm);
+  background: var(--elevated-2);
+  box-shadow: var(--shadow-pop);
+  font-size: var(--fs-sm);
+  color: var(--text);
+}
+
+.chart-tooltip__label {
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.chart-tooltip__row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 1px 0;
+}
+
+.chart-tooltip__name {
+  flex: 1;
+  color: var(--text-muted);
+}
+
+.chart-tooltip__value {
+  font-weight: 600;
+}
+
+.recharts-wrapper,
+.recharts-surface {
+  outline: none;
+}
+
+.recharts-text {
+  font-family: var(--font);
+}
+
+/* Ranked list with inline bar (used for status & carrier breakdowns) */
+.bar-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.bar-list__row {
+  display: grid;
+  grid-template-columns: minmax(120px, 160px) minmax(0, 1fr) 56px;
+  align-items: center;
+  gap: 12px;
+  font-size: var(--fs-base);
+}
+
+.bar-list__track {
+  height: 8px;
+  border-radius: var(--radius-pill);
+  background: var(--elevated);
+  overflow: hidden;
+}
+
+.bar-list__fill {
+  height: 100%;
+  border-radius: var(--radius-pill);
+  background: var(--fill);
+  min-width: 3px;
+}
+
+.bar-list__value {
+  text-align: right;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
